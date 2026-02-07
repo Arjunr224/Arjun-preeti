@@ -102,4 +102,62 @@ button:hover {
   to {
     transform: translateY(100vh);
   }
+  
 }
+
+/* Forever overlay */
+#foreverOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, #ffccd5, #fff0f5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1s ease;
+  z-index: 9999;
+}
+
+#foreverOverlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.foreverContent {
+  animation: zoomIn 1.5s ease forwards;
+}
+
+.foreverContent h1 {
+  font-size: 28px;
+  color: #d6336c;
+}
+
+.foreverContent h2 {
+  font-size: 22px;
+  margin-top: 20px;
+  color: #e63956;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+

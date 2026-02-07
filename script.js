@@ -17,16 +17,35 @@ function playMusic() {
 
 // Confetti
 function forever() {
+
+  // Confetti blast
   confetti({
-    particleCount: 200,
-    spread: 120,
+    particleCount: 250,
+    spread: 150,
     origin: { y: 0.6 }
   });
 
-  setTimeout(() => {
-    alert("Forever starts now ❤️💍");
-  }, 1000);
+  // Show forever overlay
+  const overlay = document.getElementById("foreverOverlay");
+  overlay.classList.add("show");
+
+  // Floating hearts effect
+  for (let i = 0; i < 30; i++) {
+    const heart = document.createElement("div");
+    heart.innerHTML = "❤️";
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.bottom = "-20px";
+    heart.style.fontSize = "20px";
+    heart.style.animation = "floatUp 3s linear forwards";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 3000);
+  }
 }
+
 
 // Floating petals
 const petalsContainer = document.querySelector(".petals");
@@ -40,7 +59,7 @@ for (let i = 0; i < 20; i++) {
 }
 
 function checkPassword() {
-  const correctPassword = "preeti29";  // change this to your secret
+  const correctPassword = "usforever";  // change this to your secret
   const entered = document.getElementById("passwordInput").value;
 
   if (entered === correctPassword) {
@@ -49,4 +68,17 @@ function checkPassword() {
   } else {
     alert("Wrong password ❤️ Try again.");
   }
+
+  const video = document.getElementById("loveVideo");
+const bgMusic = document.getElementById("bgMusic");
+
+// When video starts playing → stop music
+video.addEventListener("play", function() {
+  bgMusic.pause();
+});
+
+// Optional: When video ends → resume music
+video.addEventListener("ended", function() {
+  bgMusic.play();
+});
 }

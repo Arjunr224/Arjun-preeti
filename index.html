@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Forever ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PASSWORD LOCK SCREEN -->
+<div id="lockScreen" class="lock">
+  <h2>This page is only for someone very special ❤️</h2>
+  <input type="password" id="passwordInput" placeholder="Enter our secret">
+  <button onclick="checkPassword()">Enter</button>
+</div>
+
+<!-- MAIN CONTENT (HIDDEN INITIALLY) -->
+<div id="mainContent" style="display:none;">
+
+  <!-- Floating Petals -->
+  <div class="petals"></div>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="music/romantic.mp3" type="audio/mp3">
+  </audio>
+
+  <section class="hero fade">
+    <h1 class="heartbeat">Preeti ❤️</h1>
+    <p>Aaj main sirf ek baat kehne aaya hoon...</p>
+    <button onclick="playMusic()">Tap for Music 🎵</button>
+  </section>
+
+  <section class="fade">
+    <h2>Our Memories 🖤 from "Hi" to I love you tak ❤️</h2>
+    <div class="gallery">
+    <img src="photos/memory1.jpeg">
+    <img src="photos/memory2.jpeg">
+    <img src="photos/memory3.jpeg">
+    <img src="photos/memory5.jpeg">
+    <img src="photos/memory4.jpeg">
+    <img src="photos/memory6.jpeg">
+  </div>
+  </section>
+
+  <section class="fade">
+  <h2>You In Saree 🌸</h2>
+  <p>Jab tum saree pehenti ho na my queen … tum unforgettable lagti ho ❤️ </p>
+  <div class="gallery">
+    <img src="photos/saree1.jpeg">
+    <img src="photos/saree2.jpeg">
+    <img src="photos/saree3.jpeg">
+  </div>
+</section>
+
+  <section class="fade">
+  <h2>Why I Love You ❤️</h2>
+  <ul>
+    <li>Tumhari smile 😊</li>
+    <li>Tumhara caring heart 💕</li>
+    <li>Tumhara cute sa gussa 😌</li>
+    <li>Tum sirf ho... jiske wajey se meri duniya bright ho jaati hai ✨</li>
+    <li>Tumara Choti choti chizo ka khayal rakhna✨</li>
+    <li>Endless list sab kuch to likh nei sakta jaga kam par jayega....</li>
+  </ul>
+</section>
+
+  <section class="fade">
+    <h2>Before I Say It… 🎥</h2>
+    <video id="loveVideo" controls playsinline>
+      <source src="video/message.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <section class="proposal fade">
+    <h1>Main tumhare saath poori zindagi jeena chahta hoon.</h1>
+    <h2>Will You Be Mine Forever? 💍</h2>
+    <button onclick="forever()">YES ❤️</button>
+  </section>
+
+</div>
+
+<!-- Confetti Library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
